@@ -1,12 +1,14 @@
 Using Naive Three-Loop (Nested Three For Loop) Approach
 
+
+Using Standard Compiled Method (g++ optimize.cpp -o opt.o)
 ----------------------------
 First Test:
 A = {{1, 3}, {2, 4}}
 B = {{5, 6}, {7, 8}}
-Time: 3.34e-07 s
 
 Results:
+Time: 3.34e-07 s
 First Row: 26 30
 Second Row: 38 44
 -----------------------------
@@ -42,3 +44,56 @@ Results:
 Time: 2.92e-07 s
 First Row: 0 0
 Second Row: 0 0
+-----------------------------
+
+
+
+
+
+
+Using Optimized Compiled Method (g++ -O3 -march=native optimize.cpp -o opt.o && ./opt.o)
+
+----------------------------
+First Test:
+A = {{1, 3}, {2, 4}}
+B = {{5, 6}, {7, 8}}
+
+
+Results:
+Time: 8.3e-08 s        
+First Row: 26 30
+Second Row: 38 44
+-----------------------------
+
+-----------------------------
+Second Test:
+A = {{1, 2}, {2, 1}}
+B = {{1, 1}, {2, 2}}
+
+Results:
+Time: 8.4e-08 s
+First Row: 5 5
+Second Row: 4 4
+-----------------------------
+
+-----------------------------
+Third Test:
+A = {{1, 0}, {0, 1}}
+B =  {{0, 1}, {0, 1}}
+
+Results:
+Time: 8.4e-08 s
+First Row: 0 1
+Second Row: 0 1
+-----------------------------
+
+-----------------------------
+Last Test:
+A = {{0, 0}, {0, 0}} 
+B = {{0, 0}, {0, 0}}
+
+Results:
+Time: 8.3e-08 s
+First Row: 0 1
+Second Row: 0 1
+-----------------------------

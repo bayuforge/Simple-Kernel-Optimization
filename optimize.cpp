@@ -5,9 +5,9 @@ using std::cout;
 void output_matrix(int C[2][2]);
 
 int main(){
-	int size = 2;                    // prev number
-	int A[2][2] = { {1, 0}, {0, 1}}; // { {1, 2}, {2, 1}}; // { {1, 3}, {2, 4}};
-	int B[2][2] = { {0, 1}, {0, 1}}; // { {1, 1}, {2, 2}}; // { {5, 6}, {7, 8}};
+	int size = 2;             // prev number
+	int A[2][2] = {{1, 0}, {0, 1}}; // { {1, 2}, {2, 1}}; // { {1, 3}, {2, 4}};
+	int B[2][2] = {{0, 1}, {0, 1}}; // { {1, 1}, {2, 2}}; // { {5, 6}, {7, 8}};
  	int C[2][2] = { {0, 0}, {0, 0}};
 	
 	auto start = std::chrono::steady_clock::now();
