@@ -1,0 +1,5 @@
+Result using ikj three-loop with optimized compile time for g++ (-O3) for 2048 size:
+g++ -O3 -march=native 2048_ikj_optimize.cpp -o 2048ikj_O3.o && ./2048ikj_O3.o
+
+check: 1.15964e+11
+Time: 1.35753 s

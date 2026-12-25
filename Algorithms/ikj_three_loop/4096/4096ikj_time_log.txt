@@ -1,0 +1,5 @@
+Result using ikj three-loop with optimized compile time for g++ (-O3) for 4096 size:
+g++ -O3 -march=native 4096_ikj_optimize.cpp -o 4096ikj_O3.o && ./4096ikj_O3.o
+
+check: 9.27713e+11
+Time: 10.9237 s
