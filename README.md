@@ -1,2 +1,4 @@
 # Simple-Kernel-Optimization
-Naive approach on Kernel Optimization by optimizing Matrix Multiplication Operations
+My take on Kernel Optimization using simple methods to learn more about ML System, particularly in Kernel Optimization by optimizing matrix multiplication operation. Written 100% in C++, would be considering using pure C in the future to leverage the low-level methodologies in applying such cases.
+
+Uses *three different algorithm*, A **Naive** one where it uses the normal way of computing matrix multiplications, with no optimization on the compiled program. A **IJK Three Loop** algorithm, where it essentially is a naive algorithm with some compiler optimization under the hood with -O3 (maximum optimization for g++ compiler) along with -march=native that allows the compiler to use the CPU instruction set that it is compiled with and some tunes instruction scheduling for that CPU. Lastly a **IKJ Three Loop**, where it changes the innermost structure of the for loop in the *IJK* or *Naive* where J is now the innermost loop instead of K; it uses both -O3 and -march=native to highly optimized the compiled version of the program.

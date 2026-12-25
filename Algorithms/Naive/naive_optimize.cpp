@@ -5,12 +5,12 @@ using std::cout;
 void output_matrix(int C[2][2]);
 
 int main(){
-	int size = 2;             // prev number
+	int size = 2;                    // prev number
 	int A[2][2] = {{1, 0}, {0, 1}}; // { {1, 2}, {2, 1}}; // { {1, 3}, {2, 4}};
 	int B[2][2] = {{0, 1}, {0, 1}}; // { {1, 1}, {2, 2}}; // { {5, 6}, {7, 8}};
  	int C[2][2] = { {0, 0}, {0, 0}};
 	
-	auto start = std::chrono::steady_clock::now();
+	auto start = std::chrono::steady_clock::now(); // clock begins before the loop to calculate start speed
 	for (int i = 0; i < size; i++){
 		for (int j = 0; j < size; j++){
 		double sum = 0.0;
@@ -18,9 +18,10 @@ int main(){
 				sum += A[i][k] * B[k][j];
 			}
 		C[i][j] = sum;
-		// cout << "i=" << i << " j=" << j << " sum=" << sum << "\n";
+		// cout << "i=" << i << " j=" << j << " sum=" << sum << "\n"; (extra line to catch errors)
 		}
 	}
+	//the clock stops, and calculate the difference for the actual speed of the calculation
 	auto end = std::chrono::steady_clock::now();
 	std::chrono::duration<double> elapsed = end - start;
 	cout << "Time: " << elapsed.count() << " s\n";
