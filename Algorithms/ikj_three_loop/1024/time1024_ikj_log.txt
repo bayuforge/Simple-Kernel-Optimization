@@ -1,0 +1,16 @@
+This log file uses i, k, j three-loop method, where now j is the innermost loop (1024_ikj_optimize.cpp) 
+it uses both (-O3) and (-O0) compiled method using g++ compiler:
+
+
+Results for compiled time for 1024_ikj_optimize.cpp with
+g++ -O0 -march=native 1024_ikj_optimize.cpp -o 1024ikj_O0.o && ./1024ikj_O0.o
+
+check: 1.44955e+10
+Time: 3.92851 s
+
+
+Result for compiled time for 1024_ikj_optimize.cpp with
+g++ -O3 -march=native 1024_ikj_optimize.cpp -o 1024ikj_O3.o && ./1024ikj_O3.o
+
+check: 1.44955e+10
+Time: 0.201731 s

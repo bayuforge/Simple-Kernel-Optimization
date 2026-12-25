@@ -1,0 +1,15 @@
+This is the log of 1024 matrix size (1024_optimize.cpp), uses i, j, k three-loop method and is 
+compiled and optimized using:
+g++ -O3 -march=native optimize.cpp -o opt1024_O3.o && ./opt1024_O3.o (-03)
+
+and 
+
+g++ -O0 -march=native optimize.cpp -o opt1024_O0.o && ./opt1024_O0.o (-O0)
+
+First case uses -O3, where result are:
+check: 1.44955e+10
+Time: 1.34709 s
+
+Second case, uses -O0, where the result are:
+check: 1.44955e+10
+Time: 4.01521 s
